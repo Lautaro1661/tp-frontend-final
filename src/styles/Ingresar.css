@@ -1,0 +1,12 @@
+.registro-section {
+  padding: 45px 32px;
+  background-color: #061525;
+}
+
+/* Título */
+.registro-section h1 {
+  font-size: 2rem;
+  color: #e8f4f8;
+  text-align: center;
+  margin-bottom: 40px;
+}

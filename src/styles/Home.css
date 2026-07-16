@@ -1,0 +1,92 @@
+/* CAROUSEL */
+.carousel-item img {
+  height: 559px;
+  width: 100px;
+  object-fit: cover;
+}
+
+.carousel-caption {
+  background-color: rgba(0, 0, 0, 0.6);
+  padding: 20px;
+  border-radius: 10px;
+}
+
+/* "Marcas que confian en nosotros" */
+.marcas {
+  padding: 40px 20px;
+  text-align: center;
+  background-color: #eef4f1;
+}
+
+.marcas-titulo {
+  font-size: 1.5rem;
+  margin-bottom: 30px;
+  color: #0f172a;
+}
+
+.contenedor-marcas {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  width: 100%;
+}
+
+.contenedor-marcas img {
+  height: 135px;
+  object-fit: contain;
+  opacity: 0.7;
+  transition: 0.3s;
+}
+
+.contenedor-marcas img:hover {
+  opacity: 1;
+}
+
+/* Título principal */
+.contenedor-titulo {
+  background-color: #0d1117;
+  text-align: center;
+  padding: 1rem 1rem 1rem;
+}
+
+.titulo-principal {
+  font-size: clamp(2rem, 5vw, 3.5rem);
+  font-weight: 700;
+  color: #ffffff;
+  margin: 0 0 0.75rem;
+  letter-spacing: -0.5px;
+  line-height: 1.2;
+}
+
+.highlight {
+  color: #22c55e;
+}
+
+.subtitulo {
+  font-size: clamp(1rem, 2.5vw, 1.25rem);
+  color: #94a3b8;
+  margin: 0;
+  font-weight: 400;
+}
+
+/* Razones para elegirnos */
+.razones-para-elegir {
+  padding: 4rem 2rem;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.razones-para-elegir h2 {
+  font-size: 1.6rem;
+  font-weight: 600;
+  color: #1a1a2e;
+  margin-bottom: 2rem;
+  text-align: center;
+}
+
+.razones-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.25rem;
+}
